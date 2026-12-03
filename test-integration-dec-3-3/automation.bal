@@ -6,7 +6,7 @@ string currentTimeStamp = check getFormattedCurrentTimeStamp();
 
 public function main() returns error? {
     do {
-        log:printInfo("Hello From Customized Integration");
+        log:printInfo("Hello From Customized Integration 2");
         string query = "SELECT FIELDS(STANDARD) FROM Opportunity";
         string prefix = "All Opportunities";
 
